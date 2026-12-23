@@ -34,7 +34,7 @@ I learned to work this way in **healthcare AI**, where a confident wrong answer 
 
 | | Agent | Task | Built with |
 |---|---|---|---|
-| 🩺 | [**PostCareAI**](https://github.com/SyedAshhadIbrar/PostCareAI) | Clinician-supervised post-operative patient follow-up | Multi-agent · multimodal LLMs |
+| 🤖 | [**PostCareAI**](https://github.com/SyedAshhadIbrar/PostCareAI) | Clinician-supervised post-operative patient follow-up | Multi-agent · multimodal LLMs |
 | ⚖️ | [**ActLens**](https://github.com/SyedAshhadIbrar/ActLens) | Citation-backed EU AI Act compliance assistant | LangChain · hybrid RAG |
 | 🧪 | [**clinicdoc**](https://github.com/SyedAshhadIbrar/clinicdoc) | Audits clinical NLP datasets before training | Python · offline, deterministic |
 | 🎯 | [**Surgical Tool Navigation**](https://github.com/SyedAshhadIbrar/Aruco-Marker-Based-Surgical-Tool-Navigation-System) | Real-time surgical tool tracking with AR guidance | OpenCV · ArUco |
