@@ -99,7 +99,7 @@
 <rect x="40" y="232" width="330" height="100" rx="10" fill="#ffffff" fill-opacity=".6" stroke="#e1e2f3"/>
 <text class="m" x="54" y="254" font-size="11.5" style="fill:#141433"><tspan style="fill:#7c3aed">$</tspan> agent.run("who is ashhad?")</text>
 <text class="m" x="54" y="271" font-size="11.5" style="fill:#6a6d90"><tspan style="fill:#7c3aed">→</tspan> github.repos=9  stars=6</text>
-<text class="m" x="54" y="288" font-size="11.5" style="fill:#6a6d90"><tspan style="fill:#7c3aed">→</tspan> contrib.1y=143  uptime=2y 5m 7d</text>
+<text class="m" x="54" y="288" font-size="11.5" style="fill:#6a6d90"><tspan style="fill:#7c3aed">→</tspan> contrib.1y=143  uptime=2y 5m 8d</text>
 <text class="m" x="54" y="305" font-size="11.5" style="fill:#6a6d90"><tspan style="fill:#7c3aed">→</tspan> loc +36,859 / -3,064</text>
 <text class="m" x="54" y="322" font-size="11.5" style="fill:#0891b2"><tspan style="fill:#7c3aed">✓</tspan> evals passed · answer grounded</text>
 <rect class="cur" x="290" y="312" width="7" height="12" fill="#0891b2"/>
